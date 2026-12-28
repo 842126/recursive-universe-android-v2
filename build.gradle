@@ -1,0 +1,16 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.recursiveuniverse.game'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.recursiveuniverse.game'
+        minSdk 23
+        targetSdk 35
+        versionCode 9
+        versionName '0.9'
+    }
+}
